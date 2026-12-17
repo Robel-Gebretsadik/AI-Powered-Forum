@@ -1,0 +1,93 @@
+/**
+ * Markdown + code blocks for RAG answers (Evangadi tokens).
+ */
+
+.root {
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--text-primary);
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.root > *:first-child {
+  margin-top: 0;
+}
+
+.root > *:last-child {
+  margin-bottom: 0;
+}
+
+.p {
+  margin: 0 0 var(--spacing-md);
+}
+
+.ul,
+.ol {
+  margin: 0 0 var(--spacing-md);
+  padding-left: 1.25rem;
+}
+
+.li {
+  margin-bottom: var(--spacing-xs);
+}
+
+.h2 {
+  margin: var(--spacing-lg) 0 var(--spacing-sm);
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+}
+
+.h3 {
+  margin: var(--spacing-md) 0 var(--spacing-xs);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+}
+
+.blockquote {
+  margin: 0 0 var(--spacing-md);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-left: 3px solid var(--primary);
+  background-color: var(--surface-container-low);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  color: var(--text-secondary);
+}
+
+.a {
+  color: var(--primary-dark);
+  font-weight: var(--font-medium);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.a:hover {
+  color: var(--primary-hover);
+}
+
+.hr {
+  margin: var(--spacing-lg) 0;
+  border: none;
+  border-top: 1px solid var(--border);
+}
+
+.inlineCode {
+  padding: 0.125rem 0.35rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.8125em;
+  font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas,
+    monospace;
+  background-color: var(--surface-container-high);
+  color: var(--tertiary);
+}
+
+.codeBlock {
+  margin: var(--spacing-md) 0;
+  border-radius: var(--radius-lg);
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  box-shadow: var(--shadow-md);
+}
