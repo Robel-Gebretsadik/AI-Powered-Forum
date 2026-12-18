@@ -15,7 +15,28 @@ const app = express();
 const port = process.env.PORT || 3777;
 
 // Middleware
-app.use(cors());
+
+// Middleware   that is to the vercel
+const allowedOrigins = [
+  'http://localhost:5173',
+  process.env.FRONTEND_URL,
+].filter(Boolean);
+
+app.use(
+  cors({
+    origin: (origin, callback) => {
+      // Allow requests without an origin (e.g. Postman or server-to-server)
+      if (!origin || allowedOrigins.includes(origin)) {
+        return callback(null, true);
+      }
+
+      return callback(new Error('Not allowed by CORS'));
+    },
+    credentials: true,
+  }),
+);
+
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
